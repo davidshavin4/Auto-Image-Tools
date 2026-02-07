@@ -1,5 +1,5 @@
 import "../styles/home.css";
-import type { Tool, Route } from "../types";
+import type { Tool } from "../types";
 import { router } from "../router";
 
 const tools: Tool[] = [

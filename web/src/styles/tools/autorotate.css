@@ -293,10 +293,12 @@
   background: var(--border-color);
   outline: none;
   -webkit-appearance: none;
+  appearance: none;
 }
 
 #rotation-slider::-webkit-slider-thumb {
   -webkit-appearance: none;
+  appearance: none;
   width: 20px;
   height: 20px;
   border-radius: 50%;
